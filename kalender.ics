@@ -38,6 +38,26 @@ LAST-MODIFIED:20250105T201508Z
 CATEGORIES:Kinder & Familien
 END:VEVENT
 BEGIN:VEVENT
+UID:53795789
+DTSTAMP:20261217T090802Z
+DTSTART;TZID=Europe/Berlin:20261021T180000
+DTEND;TZID=Europe/Berlin:20261021T200000
+SUMMARY:Gottesdienst zu Kanzler Feige in Hessisch Lichtenau mit anschließe
+ ndem Beisammensein
+SEQUENCE:100900323
+LOCATION:Stadtkirche Hessisch Lichtenau\, Landgrafenstr. 19\, 37235 Hessisc
+ h Lichtenau
+DESCRIPTION:Gottesdienst zum Gedenken an Johannes Kanzler Feige\n\nmit ansc
+ hließendem Beisammensein\n\n[https://edge.churchdesk.com/non/ckeditorlarg
+ e/public/o/5801/2026_kanzler-feige_plakat.jpg]© mit KI generiert\n\n\n\nM
+ itwirkender: Lektorin Sylke Goebel und Pfarrer Dominik Teminski\n\nEreigni
+ s-URL: https://landing.churchdesk.com/de/e/53795789
+URL:https://landing.churchdesk.com/de/e/53795789
+STATUS:CONFIRMED
+LAST-MODIFIED:20261001T114715Z
+CATEGORIES:Gottesdienst
+END:VEVENT
+BEGIN:VEVENT
 UID:53951947
 DTSTAMP:20261217T090802Z
 DTSTART;TZID=Europe/Berlin:20261018T110000
@@ -52,23 +72,6 @@ URL:https://landing.churchdesk.com/de/e/53951947
 STATUS:CONFIRMED
 LAST-MODIFIED:20261001T112553Z
 CATEGORIES:Geselligkeit
-END:VEVENT
-BEGIN:VEVENT
-UID:61660127
-DTSTAMP:20261217T090802Z
-DTSTART;TZID=Europe/Berlin:20261018T103000
-DTEND;TZID=Europe/Berlin:20261018T113000
-SUMMARY:Gottesdienst in Hessisch Lichtenau "Drachen im Wind - Gott hält un
- s fest"
-SEQUENCE:100896722
-LOCATION:Stadtkirche Hessisch Lichtenau\, Landgrafenstr. 19\, 37235 Hessisc
- h Lichtenau
-DESCRIPTION:Mitwirkender: Frauengruppe EFA\n\nEreignis-URL: https://landing
- .churchdesk.com/de/e/61660127
-URL:https://landing.churchdesk.com/de/e/61660127
-STATUS:CONFIRMED
-LAST-MODIFIED:20261001T110831Z
-CATEGORIES:Gottesdienst
 END:VEVENT
 BEGIN:VEVENT
 UID:36163912
@@ -192,26 +195,6 @@ URL:https://landing.churchdesk.com/de/e/48813009
 STATUS:CONFIRMED
 LAST-MODIFIED:20260513T062225Z
 CATEGORIES:Besprechung
-END:VEVENT
-BEGIN:VEVENT
-UID:53795789
-DTSTAMP:20261217T090802Z
-DTSTART;TZID=Europe/Berlin:20261021T180000
-DTEND;TZID=Europe/Berlin:20261021T200000
-SUMMARY:Gottesdienst zu Kanzler Feige in Hessisch Lichtenau mit anschließe
- ndem Beisammensein
-SEQUENCE:100900323
-LOCATION:Stadtkirche Hessisch Lichtenau\, Landgrafenstr. 19\, 37235 Hessisc
- h Lichtenau
-DESCRIPTION:Gottesdienst zum Gedenken an Johannes Kanzler Feige\n\nmit ansc
- hließendem Beisammensein\n\n[https://edge.churchdesk.com/non/ckeditorlarg
- e/public/o/5801/2026_kanzler-feige_plakat.jpg]© mit KI generiert\n\n\n\nM
- itwirkender: Lektorin Sylke Goebel und Pfarrer Dominik Teminski\n\nEreigni
- s-URL: https://landing.churchdesk.com/de/e/53795789
-URL:https://landing.churchdesk.com/de/e/53795789
-STATUS:CONFIRMED
-LAST-MODIFIED:20261001T114715Z
-CATEGORIES:Gottesdienst
 END:VEVENT
 BEGIN:VEVENT
 UID:54116220
@@ -524,6 +507,24 @@ LAST-MODIFIED:20261202T105114Z
 CATEGORIES:Geselligkeit, Andachten
 END:VEVENT
 BEGIN:VEVENT
+UID:70151195
+DTSTAMP:20261217T090802Z
+DTSTART;TZID=Europe/Berlin:20261213T160000
+DTEND;TZID=Europe/Berlin:20261213T170000
+SUMMARY:Musikalischer Gottesdienst in Hessisch Lichtenau
+SEQUENCE:104451981
+LOCATION:Stadtkirche Hessisch Lichtenau\, Landgrafenstr. 19\, 37235 Hessisc
+ h Lichtenau
+DESCRIPTION:Gemeinsam singen wir vertraute Advents- und Weihnachtslieder\, 
+ hören adventliche Worte und stimmen uns auf Weihnachten ein.\n\nAnschlie
+ ßend:\n\nHeli singt auf dem Kirchplatz\n\nMitwirkender: Pfarrer Dominik T
+ eminski\n\nEreignis-URL: https://landing.churchdesk.com/de/e/70151195
+URL:https://landing.churchdesk.com/de/e/70151195
+STATUS:CONFIRMED
+LAST-MODIFIED:20261209T072813Z
+CATEGORIES:Gottesdienst
+END:VEVENT
+BEGIN:VEVENT
 UID:36716924
 DTSTAMP:20261217T090802Z
 DTSTART;TZID=Europe/Berlin:20261214T090000
@@ -677,24 +678,6 @@ DESCRIPTION:Mitwirkender: Generation Jesus\n\nEreignis-URL: https://landing
 URL:https://landing.churchdesk.com/de/e/69770847
 STATUS:CONFIRMED
 LAST-MODIFIED:20261201T122354Z
-CATEGORIES:Gottesdienst
-END:VEVENT
-BEGIN:VEVENT
-UID:70151195
-DTSTAMP:20261217T090802Z
-DTSTART;TZID=Europe/Berlin:20261213T160000
-DTEND;TZID=Europe/Berlin:20261213T170000
-SUMMARY:Musikalischer Gottesdienst in Hessisch Lichtenau
-SEQUENCE:104451981
-LOCATION:Stadtkirche Hessisch Lichtenau\, Landgrafenstr. 19\, 37235 Hessisc
- h Lichtenau
-DESCRIPTION:Gemeinsam singen wir vertraute Advents- und Weihnachtslieder\, 
- hören adventliche Worte und stimmen uns auf Weihnachten ein.\n\nAnschlie
- ßend:\n\nHeli singt auf dem Kirchplatz\n\nMitwirkender: Pfarrer Dominik T
- eminski\n\nEreignis-URL: https://landing.churchdesk.com/de/e/70151195
-URL:https://landing.churchdesk.com/de/e/70151195
-STATUS:CONFIRMED
-LAST-MODIFIED:20261209T072813Z
 CATEGORIES:Gottesdienst
 END:VEVENT
 BEGIN:VEVENT
@@ -967,6 +950,20 @@ LAST-MODIFIED:20260107T090942Z
 CATEGORIES:Senioren
 END:VEVENT
 BEGIN:VEVENT
+UID:44765872
+DTSTAMP:20261217T090802Z
+DTSTART;TZID=Europe/Berlin:20270310T143000
+DTEND;TZID=Europe/Berlin:20270310T163000
+SUMMARY:Seniorennachmittag
+SEQUENCE:92361225
+LOCATION:Gemeindehaus\, Mühlweg 21\, 37235 Hessisch Lichtenau
+DESCRIPTION:Ereignis-URL: https://landing.churchdesk.com/de/e/44765872
+URL:https://landing.churchdesk.com/de/e/44765872
+STATUS:CONFIRMED
+LAST-MODIFIED:20260107T090942Z
+CATEGORIES:Senioren
+END:VEVENT
+BEGIN:VEVENT
 UID:48813007
 DTSTAMP:20261217T090802Z
 DTSTART;TZID=Europe/Berlin:20270217T190000
@@ -1147,20 +1144,6 @@ URL:https://landing.churchdesk.com/de/e/44765044
 STATUS:CONFIRMED
 LAST-MODIFIED:20260107T090517Z
 CATEGORIES:Geselligkeit
-END:VEVENT
-BEGIN:VEVENT
-UID:44765872
-DTSTAMP:20261217T090802Z
-DTSTART;TZID=Europe/Berlin:20270310T143000
-DTEND;TZID=Europe/Berlin:20270310T163000
-SUMMARY:Seniorennachmittag
-SEQUENCE:92361225
-LOCATION:Gemeindehaus\, Mühlweg 21\, 37235 Hessisch Lichtenau
-DESCRIPTION:Ereignis-URL: https://landing.churchdesk.com/de/e/44765872
-URL:https://landing.churchdesk.com/de/e/44765872
-STATUS:CONFIRMED
-LAST-MODIFIED:20260107T090942Z
-CATEGORIES:Senioren
 END:VEVENT
 BEGIN:VEVENT
 UID:44765873
