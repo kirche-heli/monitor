@@ -24,6 +24,22 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:64418056
+DTSTAMP:20261221T111226Z
+DTSTART;TZID=Europe/Berlin:20261025T103000
+DTEND;TZID=Europe/Berlin:20261025T113000
+SUMMARY:Gottesdienst in Hessisch Lichtenau "Lebenswert bis ans Ende"
+SEQUENCE:101964552
+LOCATION:Stadtkirche Hessisch Lichtenau\, Landgrafenstr. 19\, 37235 Hessisc
+ h Lichtenau
+DESCRIPTION:Mitwirkender: Pfarrerin Anja Peters\n\nEreignis-URL: https://la
+ nding.churchdesk.com/de/e/64418056
+URL:https://landing.churchdesk.com/de/e/64418056
+STATUS:CONFIRMED
+LAST-MODIFIED:20261023T091828Z
+CATEGORIES:Gottesdienst
+END:VEVENT
+BEGIN:VEVENT
 UID:36163912
 DTSTAMP:20261221T111226Z
 DTSTART;TZID=Europe/Berlin:20261102T090000
@@ -141,22 +157,6 @@ DESCRIPTION:Mitwirkender: Pfarrerin Anja Peters\n\nEreignis-URL: https://la
 URL:https://landing.churchdesk.com/de/e/54116220
 STATUS:CONFIRMED
 LAST-MODIFIED:20261009T070348Z
-CATEGORIES:Gottesdienst
-END:VEVENT
-BEGIN:VEVENT
-UID:64418056
-DTSTAMP:20261221T111226Z
-DTSTART;TZID=Europe/Berlin:20261025T103000
-DTEND;TZID=Europe/Berlin:20261025T113000
-SUMMARY:Gottesdienst in Hessisch Lichtenau "Lebenswert bis ans Ende"
-SEQUENCE:101964552
-LOCATION:Stadtkirche Hessisch Lichtenau\, Landgrafenstr. 19\, 37235 Hessisc
- h Lichtenau
-DESCRIPTION:Mitwirkender: Pfarrerin Anja Peters\n\nEreignis-URL: https://la
- nding.churchdesk.com/de/e/64418056
-URL:https://landing.churchdesk.com/de/e/64418056
-STATUS:CONFIRMED
-LAST-MODIFIED:20261023T091828Z
 CATEGORIES:Gottesdienst
 END:VEVENT
 BEGIN:VEVENT
@@ -577,6 +577,21 @@ LAST-MODIFIED:20260107T090517Z
 CATEGORIES:Geselligkeit
 END:VEVENT
 BEGIN:VEVENT
+UID:44765042
+DTSTAMP:20261221T111226Z
+DTSTART;TZID=Europe/Berlin:20270127T170000
+DTEND;TZID=Europe/Berlin:20270127T190000
+SUMMARY:Spiele-Abend
+SEQUENCE:92360164
+LOCATION:Gemeindehaus\, Mühlweg 21\, Mühlweg 21\, 37235 Hessisch Lichtena
+ u
+DESCRIPTION:Ereignis-URL: https://landing.churchdesk.com/de/e/44765042
+URL:https://landing.churchdesk.com/de/e/44765042
+STATUS:CONFIRMED
+LAST-MODIFIED:20260107T090517Z
+CATEGORIES:Geselligkeit
+END:VEVENT
+BEGIN:VEVENT
 UID:48813008
 DTSTAMP:20261221T111226Z
 DTSTART;TZID=Europe/Berlin:20270120T190000
@@ -872,21 +887,6 @@ LAST-MODIFIED:20260107T090517Z
 CATEGORIES:Geselligkeit
 END:VEVENT
 BEGIN:VEVENT
-UID:44765042
-DTSTAMP:20261221T111226Z
-DTSTART;TZID=Europe/Berlin:20270127T170000
-DTEND;TZID=Europe/Berlin:20270127T190000
-SUMMARY:Spiele-Abend
-SEQUENCE:92360164
-LOCATION:Gemeindehaus\, Mühlweg 21\, Mühlweg 21\, 37235 Hessisch Lichtena
- u
-DESCRIPTION:Ereignis-URL: https://landing.churchdesk.com/de/e/44765042
-URL:https://landing.churchdesk.com/de/e/44765042
-STATUS:CONFIRMED
-LAST-MODIFIED:20260107T090517Z
-CATEGORIES:Geselligkeit
-END:VEVENT
-BEGIN:VEVENT
 UID:44765871
 DTSTAMP:20261221T111226Z
 DTSTART;TZID=Europe/Berlin:20270210T143000
@@ -1157,6 +1157,25 @@ LAST-MODIFIED:20260513T062226Z
 CATEGORIES:Besprechung
 END:VEVENT
 BEGIN:VEVENT
+UID:48813012
+DTSTAMP:20261221T111226Z
+DTSTART;TZID=Europe/Berlin:20270519T190000
+DTEND;TZID=Europe/Berlin:20270519T210000
+SUMMARY:EFA-Gruppe
+SEQUENCE:96199803
+LOCATION:Kataharinenhaus\, Kirchstraße 18\, 37235 Hessisch Lichtenau
+DESCRIPTION:Die Frauengruppe Evangelischer Frauen Abend trifft sich am 3. M
+ ittwoch eines Monats um 19 Uhr im Katharinenhaus (Kirchstraße 18\, neben 
+ der Stadtkirche Hessisch Lichtenau). Interessierte sind herzlich willkomme
+ n!\n\nKontakt: Angelika Hinkel\, Roswitha Hnida\, Telefon 05602-4475.\n\nU
+ nd sie organisiert den Spiele-Abend &hellip\;\n\n\n\nMitwirkender: EFA-Gru
+ ppe\n\nEreignis-URL: https://landing.churchdesk.com/de/e/48813012
+URL:https://landing.churchdesk.com/de/e/48813012
+STATUS:CONFIRMED
+LAST-MODIFIED:20260513T062226Z
+CATEGORIES:Besprechung
+END:VEVENT
+BEGIN:VEVENT
 UID:39321735
 DTSTAMP:20261221T111226Z
 DTSTART;TZID=Europe/Berlin:20270524T090000
@@ -1327,6 +1346,21 @@ LAST-MODIFIED:20260107T090518Z
 CATEGORIES:Geselligkeit
 END:VEVENT
 BEGIN:VEVENT
+UID:44765047
+DTSTAMP:20261221T111226Z
+DTSTART;TZID=Europe/Berlin:20270728T170000
+DTEND;TZID=Europe/Berlin:20270728T190000
+SUMMARY:Spiele-Abend
+SEQUENCE:92360169
+LOCATION:Gemeindehaus\, Mühlweg 21\, Mühlweg 21\, 37235 Hessisch Lichtena
+ u
+DESCRIPTION:Ereignis-URL: https://landing.churchdesk.com/de/e/44765047
+URL:https://landing.churchdesk.com/de/e/44765047
+STATUS:CONFIRMED
+LAST-MODIFIED:20260107T090518Z
+CATEGORIES:Geselligkeit
+END:VEVENT
+BEGIN:VEVENT
 UID:44765876
 DTSTAMP:20261221T111226Z
 DTSTART;TZID=Europe/Berlin:20270609T143000
@@ -1353,25 +1387,6 @@ URL:https://landing.churchdesk.com/de/e/44765877
 STATUS:CONFIRMED
 LAST-MODIFIED:20260107T090942Z
 CATEGORIES:Senioren
-END:VEVENT
-BEGIN:VEVENT
-UID:48813012
-DTSTAMP:20261221T111226Z
-DTSTART;TZID=Europe/Berlin:20270519T190000
-DTEND;TZID=Europe/Berlin:20270519T210000
-SUMMARY:EFA-Gruppe
-SEQUENCE:96199803
-LOCATION:Kataharinenhaus\, Kirchstraße 18\, 37235 Hessisch Lichtenau
-DESCRIPTION:Die Frauengruppe Evangelischer Frauen Abend trifft sich am 3. M
- ittwoch eines Monats um 19 Uhr im Katharinenhaus (Kirchstraße 18\, neben 
- der Stadtkirche Hessisch Lichtenau). Interessierte sind herzlich willkomme
- n!\n\nKontakt: Angelika Hinkel\, Roswitha Hnida\, Telefon 05602-4475.\n\nU
- nd sie organisiert den Spiele-Abend &hellip\;\n\n\n\nMitwirkender: EFA-Gru
- ppe\n\nEreignis-URL: https://landing.churchdesk.com/de/e/48813012
-URL:https://landing.churchdesk.com/de/e/48813012
-STATUS:CONFIRMED
-LAST-MODIFIED:20260513T062226Z
-CATEGORIES:Besprechung
 END:VEVENT
 BEGIN:VEVENT
 UID:48813013
@@ -1538,19 +1553,18 @@ LAST-MODIFIED:20250927T140547Z
 CATEGORIES:Kinder & Familien
 END:VEVENT
 BEGIN:VEVENT
-UID:44765047
+UID:41905752
 DTSTAMP:20261221T111226Z
-DTSTART;TZID=Europe/Berlin:20270728T170000
-DTEND;TZID=Europe/Berlin:20270728T190000
-SUMMARY:Spiele-Abend
-SEQUENCE:92360169
-LOCATION:Gemeindehaus\, Mühlweg 21\, Mühlweg 21\, 37235 Hessisch Lichtena
- u
-DESCRIPTION:Ereignis-URL: https://landing.churchdesk.com/de/e/44765047
-URL:https://landing.churchdesk.com/de/e/44765047
+DTSTART;TZID=Europe/Berlin:20271004T090000
+DTEND;TZID=Europe/Berlin:20271004T100000
+SUMMARY:Krabbelgruppe
+SEQUENCE:89575376
+LOCATION:Gemeindehaus\, Mühlweg 21\, 37235 Hessisch Lichtenau
+DESCRIPTION:Ereignis-URL: https://landing.churchdesk.com/de/e/41905752
+URL:https://landing.churchdesk.com/de/e/41905752
 STATUS:CONFIRMED
-LAST-MODIFIED:20260107T090518Z
-CATEGORIES:Geselligkeit
+LAST-MODIFIED:20251004T140557Z
+CATEGORIES:Kinder & Familien
 END:VEVENT
 BEGIN:VEVENT
 UID:44765048
@@ -1633,20 +1647,6 @@ URL:https://landing.churchdesk.com/de/e/48813016
 STATUS:CONFIRMED
 LAST-MODIFIED:20260513T062226Z
 CATEGORIES:Besprechung
-END:VEVENT
-BEGIN:VEVENT
-UID:41905752
-DTSTAMP:20261221T111226Z
-DTSTART;TZID=Europe/Berlin:20271004T090000
-DTEND;TZID=Europe/Berlin:20271004T100000
-SUMMARY:Krabbelgruppe
-SEQUENCE:89575376
-LOCATION:Gemeindehaus\, Mühlweg 21\, 37235 Hessisch Lichtenau
-DESCRIPTION:Ereignis-URL: https://landing.churchdesk.com/de/e/41905752
-URL:https://landing.churchdesk.com/de/e/41905752
-STATUS:CONFIRMED
-LAST-MODIFIED:20251004T140557Z
-CATEGORIES:Kinder & Familien
 END:VEVENT
 BEGIN:VEVENT
 UID:42052570
@@ -1899,20 +1899,6 @@ LAST-MODIFIED:20260513T062226Z
 CATEGORIES:Besprechung
 END:VEVENT
 BEGIN:VEVENT
-UID:44565930
-DTSTAMP:20261221T111226Z
-DTSTART;TZID=Europe/Berlin:20271220T090000
-DTEND;TZID=Europe/Berlin:20271220T100000
-SUMMARY:Krabbelgruppe
-SEQUENCE:92037609
-LOCATION:Gemeindehaus\, Mühlweg 21\, 37235 Hessisch Lichtenau
-DESCRIPTION:Ereignis-URL: https://landing.churchdesk.com/de/e/44565930
-URL:https://landing.churchdesk.com/de/e/44565930
-STATUS:CONFIRMED
-LAST-MODIFIED:20251220T150438Z
-CATEGORIES:Kinder & Familien
-END:VEVENT
-BEGIN:VEVENT
 UID:48813020
 DTSTAMP:20261221T111226Z
 DTSTART;TZID=Europe/Berlin:20271215T190000
@@ -1930,5 +1916,19 @@ URL:https://landing.churchdesk.com/de/e/48813020
 STATUS:CONFIRMED
 LAST-MODIFIED:20260513T062226Z
 CATEGORIES:Besprechung
+END:VEVENT
+BEGIN:VEVENT
+UID:44565930
+DTSTAMP:20261221T111226Z
+DTSTART;TZID=Europe/Berlin:20271220T090000
+DTEND;TZID=Europe/Berlin:20271220T100000
+SUMMARY:Krabbelgruppe
+SEQUENCE:92037609
+LOCATION:Gemeindehaus\, Mühlweg 21\, 37235 Hessisch Lichtenau
+DESCRIPTION:Ereignis-URL: https://landing.churchdesk.com/de/e/44565930
+URL:https://landing.churchdesk.com/de/e/44565930
+STATUS:CONFIRMED
+LAST-MODIFIED:20251220T150438Z
+CATEGORIES:Kinder & Familien
 END:VEVENT
 END:VCALENDAR
