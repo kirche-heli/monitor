@@ -38,22 +38,6 @@ LAST-MODIFIED:20250105T201508Z
 CATEGORIES:Kinder & Familien
 END:VEVENT
 BEGIN:VEVENT
-UID:64418056
-DTSTAMP:20261223T110439Z
-DTSTART;TZID=Europe/Berlin:20261025T103000
-DTEND;TZID=Europe/Berlin:20261025T113000
-SUMMARY:Gottesdienst in Hessisch Lichtenau "Lebenswert bis ans Ende"
-SEQUENCE:101964552
-LOCATION:Stadtkirche Hessisch Lichtenau\, Landgrafenstr. 19\, 37235 Hessisc
- h Lichtenau
-DESCRIPTION:Mitwirkender: Pfarrerin Anja Peters\n\nEreignis-URL: https://la
- nding.churchdesk.com/de/e/64418056
-URL:https://landing.churchdesk.com/de/e/64418056
-STATUS:CONFIRMED
-LAST-MODIFIED:20261023T091828Z
-CATEGORIES:Gottesdienst
-END:VEVENT
-BEGIN:VEVENT
 UID:36163912
 DTSTAMP:20261223T110439Z
 DTSTART;TZID=Europe/Berlin:20261102T090000
