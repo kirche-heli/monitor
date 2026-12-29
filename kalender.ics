@@ -24,21 +24,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:44765038
-DTSTAMP:20261223T110439Z
-DTSTART;TZID=Europe/Berlin:20261028T170000
-DTEND;TZID=Europe/Berlin:20261028T190000
-SUMMARY:Spiele-Abend
-SEQUENCE:92360160
-LOCATION:Gemeindehaus\, Mühlweg 21\, Mühlweg 21\, 37235 Hessisch Lichtena
- u
-DESCRIPTION:Ereignis-URL: https://landing.churchdesk.com/de/e/44765038
-URL:https://landing.churchdesk.com/de/e/44765038
-STATUS:CONFIRMED
-LAST-MODIFIED:20260107T090516Z
-CATEGORIES:Geselligkeit
-END:VEVENT
-BEGIN:VEVENT
 UID:36163912
 DTSTAMP:20261223T110439Z
 DTSTART;TZID=Europe/Berlin:20261102T090000
@@ -409,6 +394,26 @@ LAST-MODIFIED:20261124T120148Z
 CATEGORIES:Gottesdienst
 END:VEVENT
 BEGIN:VEVENT
+UID:60395586
+DTSTAMP:20261223T110439Z
+DTSTART;TZID=Europe/Berlin:20261220T140000
+DTEND;TZID=Europe/Berlin:20261220T153000
+SUMMARY:Gottesdienst zur Verabschiedung von Pfarrer Dominik Teminski in Hes
+ sisch Lichtenau
+SEQUENCE:104627759
+LOCATION:Stadtkirche Hessisch Lichtenau\, Landgrafenstr. 19\, 37235 Hessisc
+ h Lichtenau
+DESCRIPTION:Verabschiedung von Pfarrer Dominik Teminski\n\nanschl. Beisamme
+ nsein in der Stadtkirche\n\nMitwirkender: Dekan Ralph Beyer\, Pfarrerin An
+ ja Peters\, Kirchenvorstände Hessisch Lichtenau und Günsterode\n\nEreign
+ is-URL: https://landing.churchdesk.com/de/e/60395586
+URL:https://landing.churchdesk.com/de/e/60395586
+STATUS:CONFIRMED
+LAST-MODIFIED:20261211T091724Z
+CATEGORIES:Gottesdienst, Kirchspiel Hessisch Lichtenau Highlight Gottesdien
+ st
+END:VEVENT
+BEGIN:VEVENT
 UID:69770847
 DTSTAMP:20261223T110439Z
 DTSTART;TZID=Europe/Berlin:20261220T100000
@@ -610,26 +615,6 @@ URL:https://landing.churchdesk.com/de/e/48813008
 STATUS:CONFIRMED
 LAST-MODIFIED:20260513T062225Z
 CATEGORIES:Besprechung
-END:VEVENT
-BEGIN:VEVENT
-UID:60395586
-DTSTAMP:20261223T110439Z
-DTSTART;TZID=Europe/Berlin:20261220T140000
-DTEND;TZID=Europe/Berlin:20261220T153000
-SUMMARY:Gottesdienst zur Verabschiedung von Pfarrer Dominik Teminski in Hes
- sisch Lichtenau
-SEQUENCE:104627759
-LOCATION:Stadtkirche Hessisch Lichtenau\, Landgrafenstr. 19\, 37235 Hessisc
- h Lichtenau
-DESCRIPTION:Verabschiedung von Pfarrer Dominik Teminski\n\nanschl. Beisamme
- nsein in der Stadtkirche\n\nMitwirkender: Dekan Ralph Beyer\, Pfarrerin An
- ja Peters\, Kirchenvorstände Hessisch Lichtenau und Günsterode\n\nEreign
- is-URL: https://landing.churchdesk.com/de/e/60395586
-URL:https://landing.churchdesk.com/de/e/60395586
-STATUS:CONFIRMED
-LAST-MODIFIED:20261211T091724Z
-CATEGORIES:Gottesdienst, Kirchspiel Hessisch Lichtenau Highlight Gottesdien
- st
 END:VEVENT
 BEGIN:VEVENT
 UID:60415297
@@ -1837,6 +1822,20 @@ LAST-MODIFIED:20251220T150438Z
 CATEGORIES:Kinder & Familien
 END:VEVENT
 BEGIN:VEVENT
+UID:44620804
+DTSTAMP:20261223T110439Z
+DTSTART;TZID=Europe/Berlin:20271227T090000
+DTEND;TZID=Europe/Berlin:20271227T100000
+SUMMARY:Krabbelgruppe
+SEQUENCE:92117027
+LOCATION:Gemeindehaus\, Mühlweg 21\, 37235 Hessisch Lichtenau
+DESCRIPTION:Ereignis-URL: https://landing.churchdesk.com/de/e/44620804
+URL:https://landing.churchdesk.com/de/e/44620804
+STATUS:CONFIRMED
+LAST-MODIFIED:20251227T140511Z
+CATEGORIES:Kinder & Familien
+END:VEVENT
+BEGIN:VEVENT
 UID:44765051
 DTSTAMP:20261223T110439Z
 DTSTART;TZID=Europe/Berlin:20271124T170000
@@ -1952,17 +1951,18 @@ LAST-MODIFIED:20260513T062226Z
 CATEGORIES:Besprechung
 END:VEVENT
 BEGIN:VEVENT
-UID:44620804
+UID:44765053
 DTSTAMP:20261223T110439Z
-DTSTART;TZID=Europe/Berlin:20271227T090000
-DTEND;TZID=Europe/Berlin:20271227T100000
-SUMMARY:Krabbelgruppe
-SEQUENCE:92117027
-LOCATION:Gemeindehaus\, Mühlweg 21\, 37235 Hessisch Lichtenau
-DESCRIPTION:Ereignis-URL: https://landing.churchdesk.com/de/e/44620804
-URL:https://landing.churchdesk.com/de/e/44620804
+DTSTART;TZID=Europe/Berlin:20271229T170000
+DTEND;TZID=Europe/Berlin:20271229T190000
+SUMMARY:Spiele-Abend
+SEQUENCE:92360175
+LOCATION:Gemeindehaus\, Mühlweg 21\, Mühlweg 21\, 37235 Hessisch Lichtena
+ u
+DESCRIPTION:Ereignis-URL: https://landing.churchdesk.com/de/e/44765053
+URL:https://landing.churchdesk.com/de/e/44765053
 STATUS:CONFIRMED
-LAST-MODIFIED:20251227T140511Z
-CATEGORIES:Kinder & Familien
+LAST-MODIFIED:20260107T090518Z
+CATEGORIES:Geselligkeit
 END:VEVENT
 END:VCALENDAR
